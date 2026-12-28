@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cache
+.cache/
+.vite/
+coverage/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
